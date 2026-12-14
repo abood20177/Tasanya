@@ -42,3 +42,9 @@ AddDefaultCharset utf-8
   Header append Vary Accept
   Header always set Referrer-Policy "strict-origin-when-cross-origin"
 </IfModule>
+
+# Hide leftovers and repo files
+<FilesMatch "\.(zip|git.*)$|^README\.md$">
+  Require all denied
+</FilesMatch>
+RedirectMatch 404 /\.git
