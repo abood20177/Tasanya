@@ -13,7 +13,7 @@ Tasanya is a beauty and care community from Amman, Jordan, and a store whose pro
 - **The AI advisor**: general guidance to help build a routine that suits you. It does not replace a medical consultation.
 
 ## Categories
-Skin · Makeup · Hair · Body · Aftercare
+Skin · Makeup · Hair · Body
 
 ## Links
 - [Website](https://tasanya.com/)
