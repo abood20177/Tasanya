@@ -1,0 +1,453 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Tasanya — قريبًا | جمالك بثقة، والتوثيق علينا</title>
+<meta name="description" content="Tasanya قريبًا: مجتمع مختص بالتجميل والعناية، ومتجر لمنتجات تُجرَّب وتُوثَّق قبل أن تصلك. قريبًا على App Store وGoogle Play.">
+<meta name="theme-color" content="#EEDCE0">
+<meta name="robots" content="index, follow">
+<link rel="alternate" type="text/plain" href="/llms.txt" title="LLM summary">
+<link rel="icon" href="/favicon.ico" sizes="any">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="icon" type="image/png" sizes="32x32" href="/favicon-32x32.png">
+<link rel="icon" type="image/png" sizes="16x16" href="/favicon-16x16.png">
+<link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png">
+<link rel="manifest" href="/site.webmanifest">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Tasanya">
+<meta property="og:locale" content="ar_JO">
+<meta property="og:locale:alternate" content="en_US">
+<meta property="og:title" content="Tasanya — قريبًا">
+<meta property="og:description" content="جمالك بثقة، والتوثيق علينا. مجتمع للتجميل والعناية ومتجر لمنتجات موثّقة، قريبًا على App Store وGoogle Play.">
+<meta property="og:image" content="https://tasanya.com/assets/og-image.jpg">
+<meta property="og:url" content="https://tasanya.com/">
+<link rel="canonical" href="https://tasanya.com/">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="شعار Tasanya مع عبارة جمالك بثقة، والتوثيق علينا">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Tasanya — قريبًا">
+<meta name="twitter:description" content="جمالك بثقة، والتوثيق علينا. قريبًا على App Store وGoogle Play.">
+<meta name="twitter:image" content="https://tasanya.com/assets/og-image.jpg">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600&family=IBM+Plex+Sans+Arabic:wght@300;400;500;600&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="preload" href="assets/hero-photo.jpg" as="image" type="image/jpeg" fetchpriority="high">
+<style>
+:root{
+--surface:#FCF2E9; --cream:#EEDCE0; --raised:#FFFBF7; --paper:#F6EBD7;
+--ink:#2B2523; --ink-muted:#6B605B; --on-ink:#FCF2E9;
+--rose:#D2A5A2; --rose-soft:#F3E1DE; --rose-deep:#8E5450;
+--sage:#A4A88F; --sage-soft:#E6E8DC; --sage-deep:#5F6450; --olive:#656F64;
+--pistachio:#CBE2B5; --mist:#DDE8D0;
+--line:#DFC9CE; --hair:rgba(101,111,100,.28);
+--t-skin:#EADBD3; --t-makeup:#E8C4BE; --t-hair:#E4E6D2; --t-body:#DCE6DA;
+--r-md:16px; --r-lg:20px; --r-xl:28px;
+--float:0 18px 50px rgba(43,37,35,.10);
+--ar:"IBM Plex Sans Arabic",system-ui,sans-serif;
+--en:"Inter",system-ui,sans-serif;
+--display:"Cormorant Garamond",Georgia,serif;
+--wrap:1160px;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;font-family:var(--ar);font-size:16px;line-height:26px;color:var(--ink);background:#fff;-webkit-font-smoothing:antialiased;overflow-x:hidden}
+html[lang=en] body{font-family:var(--en)}
+img{max-width:100%;display:block}
+a{color:inherit;text-decoration:none}
+button{font:inherit;color:inherit}
+.wrap{max-width:var(--wrap);margin:0 auto;padding:0 24px}
+.latin{font-family:var(--en);font-size:.92em}
+.ico{width:24px;height:24px;fill:none;stroke:currentColor;stroke-width:1.5;stroke-linecap:round;stroke-linejoin:round;flex:none}
+:focus-visible{outline:2px solid var(--rose-deep);outline-offset:3px;border-radius:6px}
+
+/* preview ribbon */
+.preview{background:var(--ink);color:var(--on-ink);font-size:13px;line-height:20px;text-align:center;padding:9px 16px;letter-spacing:.01em}
+.preview b{font-weight:500;color:var(--pistachio)}
+
+/* header */
+.top{position:sticky;top:0;z-index:40;background:rgba(255,251,247,.78);backdrop-filter:blur(16px) saturate(1.2);-webkit-backdrop-filter:blur(16px) saturate(1.2);border-bottom:1px solid rgba(223,201,206,.55)}
+.top .wrap{display:flex;align-items:center;justify-content:space-between;height:78px}
+.brand{display:flex;align-items:center;gap:12px}
+.brand img{width:52px;height:52px;border-radius:50%;box-shadow:0 3px 12px rgba(101,111,100,.16)}
+.brand .bt{display:flex;flex-direction:column;align-items:center;line-height:1}
+.wordmark{font-family:var(--display);font-weight:600;font-size:22px;letter-spacing:.3em;margin-inline-end:-.3em;direction:ltr;color:var(--olive)}
+.slogan-sm{font-size:12.5px;font-weight:500;color:var(--ink-muted);margin-top:7px;white-space:nowrap}
+.top nav{display:flex;align-items:center;gap:6px}
+.top nav a{padding:8px 14px;border-radius:999px;font-size:15px;color:var(--ink-muted);transition:background .2s,color .2s}
+.top nav a:hover{background:var(--rose-soft);color:var(--ink)}
+.lang{min-height:40px;padding:0 16px;border-radius:999px;border:1px solid var(--line);background:var(--raised);cursor:pointer;font-family:var(--en);font-size:13px;font-weight:600;margin-inline-start:6px}
+.lang:hover{background:var(--rose-soft)}
+
+/* hero */
+.hero{position:relative;overflow:hidden;background:radial-gradient(1200px 600px at 85% -10%,rgba(210,165,162,.35),transparent 60%),linear-gradient(to bottom,var(--cream) 0%,#F7EDEF 50%,#fff 100%)}
+.hero .wrap{position:relative;display:grid;grid-template-columns:1.08fr .92fr;gap:56px;align-items:center;padding-top:72px;padding-bottom:110px}
+.wm{position:absolute;inset-inline-start:-30px;top:52%;width:560px;transform:translateY(-50%);opacity:.09;pointer-events:none}
+.hero-copy{position:relative;z-index:1}
+.soon{display:inline-flex;align-items:center;gap:12px;font-size:15px;font-weight:500;color:var(--rose-deep)}
+.soon::before,.soon::after{content:"";width:34px;height:1px;background:linear-gradient(to left,transparent,var(--rose-deep))}
+.soon::after{background:linear-gradient(to right,transparent,var(--rose-deep))}
+.soon span{background:linear-gradient(90deg,var(--rose-deep) 0%,#C98F8A 40%,var(--rose-deep) 60%,var(--rose-deep) 100%);background-size:220% 100%;-webkit-background-clip:text;background-clip:text;color:transparent;animation:shine 4.5s ease-in-out infinite;letter-spacing:.02em}
+@keyframes shine{0%{background-position:100% 0}60%,100%{background-position:-120% 0}}
+.hero h1{font-size:54px;line-height:74px;font-weight:600;margin:20px 0 20px;letter-spacing:-.01em}
+html[lang=en] .hero h1{font-family:var(--display);font-size:68px;line-height:72px;font-weight:600;letter-spacing:0}
+.hero h1 em{font-style:normal;background:linear-gradient(120deg,var(--rose-deep),#B9847F 45%,var(--sage-deep));-webkit-background-clip:text;background-clip:text;color:transparent}
+.lead{font-size:19px;line-height:32px;color:var(--ink-muted);max-width:530px;margin:0 0 34px;font-weight:400}
+.stores{display:flex;flex-wrap:wrap;gap:12px}
+.store{display:inline-flex;align-items:center;gap:12px;min-height:58px;padding:0 22px 0 20px;border-radius:14px;background:var(--ink);color:#fff;direction:ltr;font-family:var(--en);position:relative;cursor:default;box-shadow:0 10px 24px rgba(43,37,35,.16)}
+.store .ico{width:26px;height:26px}
+.store small{display:block;font-size:10.5px;line-height:13px;opacity:.78;letter-spacing:.02em}
+.store b{display:block;font-size:18px;line-height:22px;font-weight:600;letter-spacing:-.01em}
+.store .tag{position:absolute;top:-13px;right:-10px;background:var(--pistachio);color:var(--ink);font-family:var(--ar);font-size:11.5px;line-height:16px;font-weight:600;padding:3px 10px;border-radius:999px;border:2px solid #fff}
+html[lang=en] .store .tag{font-family:var(--en)}
+.hint{margin-top:16px;font-size:14px;color:var(--ink-muted)}
+
+.visual{position:relative;justify-self:center;z-index:1}
+.arch{position:relative;width:390px;height:520px;border-radius:195px 195px var(--r-xl) var(--r-xl);overflow:hidden;box-shadow:0 0 0 1px var(--hair),0 0 0 12px rgba(255,251,247,.7),0 0 0 13px var(--hair),var(--float)}
+.arch img{width:100%;height:100%;object-fit:cover;object-position:50% 30%}
+.ring{position:absolute;inset:-34px;border:1px solid var(--hair);border-radius:230px 230px 40px 40px;pointer-events:none}
+.pill{position:absolute;display:flex;align-items:center;gap:10px;background:rgba(255,251,247,.92);backdrop-filter:blur(8px);border:1px solid var(--line);border-radius:999px;padding:8px 16px 8px 10px;box-shadow:var(--float);font-size:14px;line-height:20px;white-space:nowrap}
+html[dir=rtl] .pill{padding:8px 10px 8px 16px}
+.pill .dot{width:32px;height:32px;border-radius:50%;display:grid;place-items:center}
+.pill .dot .ico{width:18px;height:18px}
+.p1{inset-inline-end:-58px;top:86px}
+.p2{inset-inline-start:-64px;bottom:96px}
+.badge-v{display:inline-flex;align-items:center;gap:6px;background:var(--sage);color:var(--ink);border-radius:999px;padding:4px 12px 4px 10px;font-family:var(--en);font-size:12px;font-weight:600;line-height:18px}
+.badge-v .ico{width:15px;height:15px}
+
+/* statement */
+.statement{padding:120px 0 100px;text-align:center;position:relative}
+.statement .orn{width:64px;margin:0 auto 26px;opacity:.9}
+.statement p{font-size:34px;line-height:56px;font-weight:300;margin:0 auto;max-width:860px;color:var(--ink)}
+html[lang=en] .statement p{font-family:var(--display);font-size:42px;line-height:56px;font-weight:500}
+.statement p b{font-weight:500;color:var(--rose-deep)}
+html[lang=en] .statement p b{font-style:italic;font-weight:500}
+.statement .sig{margin-top:26px;font-family:var(--display);font-size:20px;letter-spacing:.3em;color:var(--olive)}
+
+/* coming */
+.coming{background:var(--surface);padding:110px 0;position:relative;overflow:hidden}
+.coming .wrap{display:grid;grid-template-columns:1fr 1fr;gap:72px;align-items:center}
+.kicker{display:inline-flex;align-items:center;gap:10px;font-family:var(--en);font-size:12px;font-weight:600;letter-spacing:.26em;text-transform:uppercase;color:var(--rose-deep);margin-bottom:14px}
+.kicker::before{content:"";width:22px;height:1px;background:currentColor}
+h2{font-size:40px;line-height:56px;font-weight:600;margin:0 0 14px}
+html[lang=en] h2{font-family:var(--display);font-size:50px;line-height:56px}
+.sub{color:var(--ink-muted);font-size:17px;line-height:29px;margin:0 0 34px;max-width:520px}
+.list{display:grid;gap:0;border-top:1px solid var(--hair)}
+.item{display:grid;grid-template-columns:52px 1fr auto;gap:18px;align-items:center;padding:20px 0;border-bottom:1px solid var(--hair)}
+.item .ic{width:52px;height:52px;border-radius:50%;display:grid;place-items:center;border:1px solid rgba(43,37,35,.06)}
+.item h3{font-size:18px;line-height:26px;font-weight:600;margin:0}
+.item p{margin:2px 0 0;font-size:14.5px;line-height:23px;color:var(--ink-muted)}
+.item .when{font-size:12.5px;color:var(--rose-deep);border:1px solid rgba(142,84,80,.3);border-radius:999px;padding:3px 12px;white-space:nowrap}
+
+.phone-stage{position:relative;display:grid;place-items:center}
+.phone-stage::before{content:"";position:absolute;width:440px;height:440px;border-radius:50%;background:radial-gradient(circle,rgba(210,165,162,.35),transparent 65%)}
+.phone{position:relative;width:300px;border-radius:46px;background:#1f1a19;padding:10px;box-shadow:0 30px 70px rgba(43,37,35,.22),inset 0 0 0 1px rgba(255,255,255,.08)}
+.screen{border-radius:37px;overflow:hidden;background:linear-gradient(to bottom,var(--cream),#fff 62%);height:620px;position:relative;font-size:13px;line-height:19px}
+.notch{position:absolute;top:10px;left:50%;transform:translateX(-50%);width:92px;height:26px;border-radius:20px;background:#1f1a19;z-index:2}
+.s-top{display:flex;align-items:center;justify-content:space-between;padding:46px 18px 10px}
+.s-top img{width:34px;height:34px;border-radius:50%}
+.s-hero{margin:6px 14px 14px;border-radius:var(--r-lg);overflow:hidden;background:var(--raised);border:1px solid var(--line)}
+.s-hero .img{height:132px;background:center 28%/cover no-repeat}
+.s-hero .txt{padding:12px 14px 14px}
+.s-hero b{display:block;font-size:14px;line-height:21px;margin-bottom:8px}
+.s-btn{display:inline-flex;padding:6px 14px;border-radius:999px;font-size:12px;font-weight:600;background:linear-gradient(to left,var(--pistachio),var(--mist));border:1px solid rgba(164,168,143,.35)}
+.s-cats{display:flex;justify-content:space-between;padding:0 16px 14px}
+.s-cat{display:flex;flex-direction:column;align-items:center;gap:5px;font-size:11px;color:var(--ink-muted)}
+.s-cat i{width:46px;height:46px;border-radius:50%;display:grid;place-items:center}
+.s-cat .ico{width:20px;height:20px;color:var(--ink)}
+.s-title{display:flex;justify-content:space-between;padding:0 16px 8px}
+.s-title b{font-size:14px}
+.s-row{display:flex;gap:10px;padding:0 14px}
+.s-card{flex:none;width:126px;background:var(--raised);border:1px solid var(--line);border-radius:var(--r-md);overflow:hidden}
+.s-card .ph{height:84px;display:grid;place-items:center;position:relative}
+.s-card .ph .ico{width:30px;height:30px;opacity:.75}
+.s-card .seal{position:absolute;bottom:6px;inset-inline-start:6px;width:20px;height:20px;border-radius:50%;background:var(--sage);display:grid;place-items:center}
+.s-card .seal .ico{width:12px;height:12px;opacity:1}
+.s-card .meta{padding:7px 10px 9px;font-size:11px;color:var(--ink-muted)}
+.s-card .meta b{display:block;font-size:12px;color:var(--ink)}
+.s-tabs{position:absolute;bottom:0;left:0;right:0;display:flex;justify-content:space-around;background:var(--raised);border-top:1px solid var(--line);padding:10px 6px 18px}
+.s-tabs div{display:flex;flex-direction:column;align-items:center;gap:3px;font-size:10.5px;color:var(--ink-muted)}
+.s-tabs .on{color:var(--ink);font-weight:600}
+.s-tabs .ico{width:20px;height:20px}
+.s-veil{position:absolute;inset:0;background:linear-gradient(to bottom,transparent 55%,rgba(255,251,247,.0) 100%)}
+
+/* categories */
+.cats{padding:110px 0 100px;text-align:center}
+.cats .sub{margin:0 auto 46px}
+.cat-row{display:flex;justify-content:center;gap:42px;flex-wrap:wrap}
+.cat{display:flex;flex-direction:column;align-items:center;gap:14px;font-size:16px;font-weight:500}
+.cat i{width:104px;height:104px;border-radius:50%;display:grid;place-items:center;border:1px solid rgba(43,37,35,.05);position:relative;transition:transform .35s ease}
+.cat i::after{content:"";position:absolute;inset:-8px;border-radius:50%;border:1px solid var(--hair)}
+.cat:hover i{transform:translateY(-4px)}
+.cat i .ico{width:40px;height:40px;stroke-width:1.25}
+
+/* finale */
+.finale{padding:0 0 110px}
+.finale-card{position:relative;overflow:hidden;border-radius:36px;background:radial-gradient(700px 380px at 50% 0%,rgba(210,165,162,.38),transparent 70%),linear-gradient(to bottom,var(--paper),var(--surface));border:1px solid var(--line);padding:80px 40px 76px;text-align:center}
+.finale-card .logo{width:200px;margin:0 auto 30px;filter:drop-shadow(0 14px 30px rgba(101,111,100,.18))}
+.finale-card h2{margin-bottom:10px}
+.finale-card .sub{margin:0 auto 34px}
+.finale-card .stores{justify-content:center}
+.finale-card .fine{margin-top:26px;font-size:13.5px;color:var(--ink-muted)}
+
+footer{border-top:1px solid var(--line);padding:30px 0 40px;font-size:13.5px;color:var(--ink-muted)}
+footer .wrap{display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap}
+footer .f-brand{display:flex;align-items:center;gap:10px}
+footer .f-brand img{width:30px;height:30px;border-radius:50%}
+
+/* advisor */
+.fab{position:fixed;right:22px;bottom:22px;z-index:60;display:flex;align-items:center;gap:10px;min-height:56px;padding:8px 20px 8px 8px;border-radius:999px;background:var(--ink);color:var(--on-ink);border:none;cursor:pointer;box-shadow:0 12px 30px rgba(43,37,35,.28);font-weight:600;font-size:15px}
+html[dir=rtl] .fab{padding:8px 8px 8px 20px}
+.orb{width:40px;height:40px;border-radius:50%;background:linear-gradient(135deg,var(--rose),var(--pistachio));display:grid;place-items:center;color:var(--ink);flex:none}
+.orb .ico{width:22px;height:22px}
+.panel{position:fixed;right:22px;bottom:92px;z-index:60;width:330px;max-width:calc(100vw - 32px);background:var(--raised);border:1px solid var(--line);border-radius:var(--r-xl);box-shadow:0 24px 60px rgba(43,37,35,.2);overflow:hidden;transform:translateY(12px);opacity:0;pointer-events:none;transition:all .25s ease}
+.panel.open{transform:none;opacity:1;pointer-events:auto}
+.panel-h{display:flex;align-items:center;gap:10px;padding:16px 18px;background:linear-gradient(to left,var(--rose-soft),var(--raised));border-bottom:1px solid var(--line)}
+.panel-h b{display:block;font-size:15px;line-height:20px}
+.panel-h small{color:var(--rose-deep);font-size:12px}
+.panel-h .x{margin-inline-start:auto;background:none;border:none;cursor:pointer;font-size:22px;line-height:1;color:var(--ink-muted)}
+.panel-b{padding:16px 18px 20px;display:grid;gap:12px}
+.bubble{background:#fff;border:1px solid var(--line);border-radius:var(--r-md);padding:12px 14px;font-size:14px;line-height:22px}
+.fine2{font-size:12px;line-height:18px;color:var(--ink-muted);margin:0}
+
+/* reveal */
+.rv{opacity:0;transform:translateY(18px);transition:opacity .9s ease,transform .9s ease}
+.rv.in{opacity:1;transform:none}
+
+@media (max-width:1000px){
+.hero .wrap,.coming .wrap{grid-template-columns:1fr;gap:60px}
+.top nav a{display:none}
+.coming .phone-stage{order:2}
+}
+@media (max-width:640px){
+.wrap{padding:0 20px}
+.top .wrap{height:68px}
+.brand img{width:42px;height:42px}
+.wordmark{font-size:17px;letter-spacing:.24em;margin-inline-end:-.24em}
+.slogan-sm{font-size:10.5px;margin-top:5px}
+.hero .wrap{padding-top:44px;padding-bottom:80px}
+.hero h1{font-size:40px;line-height:56px}
+html[lang=en] .hero h1{font-size:48px;line-height:52px}
+.lead{font-size:16.5px;line-height:29px}
+.stores{gap:14px}
+.store{min-height:54px;padding:0 18px}
+.wm{width:360px;top:28%;inset-inline-start:-100px}
+.arch{width:290px;height:390px;border-radius:145px 145px 24px 24px}
+.ring{inset:-22px;border-radius:170px 170px 32px 32px}
+.p1{inset-inline-end:-18px;top:44px}
+.p2{inset-inline-start:-18px;bottom:60px}
+.statement{padding:84px 0 70px}
+.statement p{font-size:25px;line-height:44px}
+html[lang=en] .statement p{font-size:30px;line-height:42px}
+.coming,.cats{padding:80px 0}
+h2{font-size:31px;line-height:46px}
+html[lang=en] h2{font-size:38px;line-height:44px}
+.item{grid-template-columns:46px 1fr;gap:14px}
+.item .ic{width:46px;height:46px}
+.item .when{grid-column:2;justify-self:start;margin-top:4px}
+.phone{width:280px}.screen{height:590px}
+.cat-row{gap:22px 18px}
+.cat i{width:84px;height:84px}
+.cat i .ico{width:32px;height:32px}
+.finale{padding-bottom:90px}
+.finale-card{padding:56px 22px;border-radius:28px}
+.finale-card .logo{width:160px}
+.fab .lbl{display:none}
+html[dir] .fab{padding:8px;right:16px;bottom:16px}
+.panel{right:16px;bottom:84px}
+footer .wrap{justify-content:center;text-align:center}
+}
+@media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important;scroll-behavior:auto!important}.rv{opacity:1;transform:none}}
+</style>
+<script type="application/ld+json">
+{"@context":"https://schema.org","@graph":[
+{"@type":"Organization","@id":"https://tasanya.com/#org","name":"Tasanya","url":"https://tasanya.com/","logo":"https://tasanya.com/icon-512.png","slogan":"جمالك بثقة، والتوثيق علينا","description":"Tasanya is an upcoming beauty and care community from Amman, Jordan, with a store of skin, makeup, hair and body care products that are tried by real people (Verified Trials) before they are listed. The app is coming soon to the App Store and Google Play.","foundingLocation":{"@type":"Place","name":"Amman, Jordan"},"areaServed":"JO","knowsLanguage":["ar","en"],"email":"info@tasanya.com","contactPoint":{"@type":"ContactPoint","contactType":"customer support","email":"info@tasanya.com","availableLanguage":["Arabic","English"]}},
+{"@type":"WebSite","@id":"https://tasanya.com/#website","url":"https://tasanya.com/","name":"Tasanya","inLanguage":["ar","en"],"publisher":{"@id":"https://tasanya.com/#org"}},
+{"@type":"MobileApplication","name":"Tasanya","operatingSystem":"iOS, Android","applicationCategory":"LifestyleApplication","description":"A beauty and care community and a store of verified products. Coming soon.","publisher":{"@id":"https://tasanya.com/#org"}}
+]}
+</script>
+</head>
+<body id="top">
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+<symbol id="i-skin" viewBox="0 0 24 24"><rect x="5.5" y="5" width="13" height="4" rx="1.5"/><path d="M6.5 9h11v8.5a3 3 0 0 1-3 3h-5a3 3 0 0 1-3-3z"/><path d="M9.5 14.5c1-.9 2-.9 3 0s2 .9 2.5.2"/></symbol><symbol id="i-makeup" viewBox="0 0 24 24"><path d="M9 21h6a1 1 0 0 0 1-1v-7.5H8V20a1 1 0 0 0 1 1z"/><path d="M8.8 12.5V9.8c0-.5.4-1 1-1h4.4c.6 0 1 .5 1 1v2.7"/><path d="M10.2 8.8V6.2c0-1.4 1.1-2.7 2.6-2.7.6 0 1 .5 1 1v4.3"/></symbol><symbol id="i-hair" viewBox="0 0 24 24"><path d="M7 20.5c-1.5-3-1-6.5.8-9.4C9.5 8.4 11 6 10.4 3.5"/><path d="M11.5 20.5c-1.2-2.6-.8-5.6.8-8.1 1.5-2.4 2.8-4.6 2.2-7"/><path d="M16 20.5c-1-2.2-.6-4.6.7-6.7 1.2-1.9 2.2-3.6 1.8-5.6"/></symbol><symbol id="i-body" viewBox="0 0 24 24"><path d="M10.5 3.5h3.5c.8 0 1.5.4 1.9 1.1"/><path d="M12 3.5v4"/><path d="M10 7.5h4"/><path d="M9 7.5h6c.8 0 1.5.7 1.5 1.5v9.5a2 2 0 0 1-2 2h-5a2 2 0 0 1-2-2V9c0-.8.7-1.5 1.5-1.5z"/><path d="M9.8 13.5c1.4-.9 3-.9 4.4 0"/></symbol><symbol id="i-advisor" viewBox="0 0 24 24"><path d="M11.4 4.6c.2-.8 1-.8 1.2 0 .8 3.2 2.2 5 5.8 5.8.8.2.8 1 0 1.2-3.6.8-5 2.6-5.8 5.8-.2.8-1 .8-1.2 0-.8-3.2-2.2-5-5.8-5.8-.8-.2-.8-1 0-1.2 3.6-.8 5-2.6 5.8-5.8z"/><path d="M18.2 16.2c.1-.4.5-.4.6 0 .3 1.2.8 1.8 2 2.1.4.1.4.5 0 .6-1.2.3-1.7.9-2 2.1-.1.4-.5.4-.6 0-.3-1.2-.8-1.8-2-2.1-.4-.1-.4-.5 0-.6 1.2-.3 1.7-.9 2-2.1z"/></symbol><symbol id="i-verified" viewBox="0 0 24 24"><path d="M12 3.5c1.3 0 2 1.2 3.1 1.6 1.1.4 2.6-.1 3.4.8.8.8.4 2.3.8 3.4.4 1.1 1.6 1.8 1.6 3.1s-1.2 2-1.6 3.1c-.4 1.1.1 2.6-.8 3.4-.8.8-2.3.4-3.4.8-1.1.4-1.8 1.6-3.1 1.6s-2-1.2-3.1-1.6c-1.1-.4-2.6.1-3.4-.8-.8-.8-.4-2.3-.8-3.4C4.3 14.2 3.1 13.5 3.1 12.2s1.2-2 1.6-3.1c.4-1.1-.1-2.6.8-3.4.8-.8 2.3-.4 3.4-.8C10 4.7 10.7 3.5 12 3.5z"/><path d="M8.8 12.3c.9.6 1.7 1.4 2.3 2.3 1.2-2.2 2.7-3.9 4.3-5"/></symbol><symbol id="i-community" viewBox="0 0 24 24"><path d="M4.5 11.5c0-3.6 3.1-6.5 7-6.5s7 2.9 7 6.5-3.1 6.5-7 6.5c-1 0-2-.2-2.9-.5l-3.3 1.3c-.4.2-.9-.2-.7-.7l.8-2.5c-.6-1.1-.9-2.3-.9-3.6z"/><path d="M11.5 14.2c-1.8-1.2-2.8-2.3-2.8-3.4 0-.9.7-1.6 1.6-1.6.6 0 1 .3 1.2.7.2-.4.6-.7 1.2-.7.9 0 1.6.7 1.6 1.6 0 1.1-1 2.2-2.8 3.4z"/></symbol><symbol id="i-bag" viewBox="0 0 24 24"><path d="M6.6 8.5h10.8c.6 0 1 .4 1.1 1l.9 9a2 2 0 0 1-2 2.2H6.6a2 2 0 0 1-2-2.2l.9-9c.1-.6.5-1 1.1-1z"/><path d="M9 10.5V7a3 3 0 0 1 6 0v3.5"/></symbol><symbol id="i-profile" viewBox="0 0 24 24"><circle cx="12" cy="8.5" r="3.5"/><path d="M5.5 19.5c.8-3 3.4-5 6.5-5s5.7 2 6.5 5"/></symbol>
+<symbol id="i-care" viewBox="0 0 24 24"><path d="M5.5 7.5a2 2 0 0 1 2-2h5a2 2 0 0 1 2 2l-.8 7.8a2.2 2.2 0 0 1-2.2 2h-3a2.2 2.2 0 0 1-2.2-2z"/><path d="M8.5 17.3h3v2.2a1 1 0 0 1-1 1h-1a1 1 0 0 1-1-1z"/><path d="M15.5 16.5c0-3 2-5 4.5-5.5-.2 2.8-1.5 5-4.5 5.5z"/></symbol>
+<symbol id="i-bag-filled" viewBox="0 0 24 24"><path fill="#2b2523" d="M6.6 8.5h10.8c.6 0 1 .4 1.1 1l.9 9a2 2 0 0 1-2 2.2H6.6a2 2 0 0 1-2-2.2l.9-9c.1-.6.5-1 1.1-1z"/><path d="M9 10.5V7a3 3 0 0 1 6 0v3.5"/></symbol>
+<symbol id="i-check" viewBox="0 0 24 24"><path d="M5 12.5l4.5 4.5L19 7.5"/></symbol>
+<symbol id="i-apple" viewBox="0 0 24 24"><path d="M16.4 12.6c0-2.6 2.1-3.8 2.2-3.9-1.2-1.8-3.1-2-3.7-2-1.6-.2-3.1.9-3.9.9-.8 0-2-.9-3.4-.9-1.7 0-3.3 1-4.2 2.6-1.8 3.1-.5 7.7 1.3 10.2.9 1.2 1.9 2.6 3.2 2.6 1.3-.1 1.8-.8 3.3-.8s2 .8 3.4.8c1.4 0 2.3-1.3 3.1-2.5 1-1.4 1.4-2.8 1.4-2.9-.1 0-2.7-1-2.7-4.1zM13.9 4.9c.7-.9 1.2-2 1-3.2-1 0-2.3.7-3 1.6-.7.8-1.2 2-1.1 3.1 1.2.1 2.3-.6 3.1-1.5z" fill="currentColor" stroke="none"/></symbol>
+<symbol id="i-play" viewBox="0 0 24 24"><path d="M4.2 2.6c-.2.2-.3.6-.3 1v16.8c0 .4.1.8.3 1l9.4-9.4z" fill="#8fd0a0" stroke="none"/><path d="M16.8 15.2l-3.2-3.2-9.4 9.4c.4.4 1 .4 1.7 0z" fill="#e8a7a2" stroke="none"/><path d="M16.8 8.8L5.9 2.6c-.7-.4-1.3-.4-1.7 0l9.4 9.4z" fill="#cfe6b8" stroke="none"/><path d="M20.4 10.8l-3.6-2-3.2 3.2 3.2 3.2 3.6-2c1-.6 1-1.8 0-2.4z" fill="#f3e1de" stroke="none"/></symbol>
+</svg>
+
+<div class="preview" data-en="This is an early preview of &lt;bdi class=&quot;latin&quot;&gt;Tasanya&lt;/bdi&gt;. &lt;b&gt;The full launch is coming soon.&lt;/b&gt;">هذه نسخة تعريفية مبدئية من <bdi class="latin">Tasanya</bdi>. <b>الإطلاق الكامل قريبًا.</b></div>
+
+<header class="top">
+<div class="wrap">
+<a class="brand" href="#top" aria-label="Tasanya">
+<img src="assets/logo.svg" alt="" width="52" height="52">
+<span class="bt"><span class="wordmark">TASANYA</span><span class="slogan-sm" data-en="Beauty with confidence, verified by us">جمالك بثقة، والتوثيق علينا</span></span>
+</a>
+<nav aria-label="الأقسام">
+<a href="#coming" data-en="What's coming">ما الذي يُحضَّر</a>
+<a href="#categories" data-en="Categories">الأقسام</a>
+<a href="#app" data-en="The app">التطبيق</a>
+<button class="lang" id="langBtn" type="button" lang="en">EN</button>
+</nav>
+</div>
+</header>
+
+<main>
+<section class="hero">
+<div class="wrap">
+<img class="wm" src="assets/mark.svg" alt="" width="560" height="508">
+<div class="hero-copy">
+<div class="soon"><span data-en="Coming soon">قريبًا</span></div>
+<h1 data-en="Beauty with confidence, &lt;em&gt;verified by us&lt;/em&gt;">جمالك بثقة، <em>والتوثيق علينا</em></h1>
+<p class="lead" data-en="Something beautiful is being prepared with care in Amman. A community for beauty and care, and a store whose products are tried by real people before they reach you.">شيء جميل يُحضَّر بعناية في عمّان. مجتمع مختص بالتجميل والعناية، ومتجر تُجرَّب منتجاته على أشخاص حقيقيين قبل أن تصلك.</p>
+<div class="stores" aria-label="App stores">
+<span class="store"><span class="tag" data-en="Soon">قريبًا</span><svg class="ico"><use href="#i-apple"/></svg><span><small>Coming soon on the</small><b>App Store</b></span></span>
+<span class="store"><span class="tag" data-en="Soon">قريبًا</span><svg class="ico"><use href="#i-play"/></svg><span><small>COMING SOON ON</small><b>Google Play</b></span></span>
+</div>
+<p class="hint" data-en="The &lt;bdi class=&quot;latin&quot;&gt;Tasanya&lt;/bdi&gt; app is coming soon to iPhone and Android.">تطبيق <bdi class="latin">Tasanya</bdi> قريبًا على <bdi class="latin">iPhone</bdi> و<bdi class="latin">Android</bdi>.</p>
+</div>
+<div class="visual">
+<span class="ring" aria-hidden="true"></span>
+<div class="arch"><img src="assets/hero-photo.jpg" fetchpriority="high" decoding="async" alt="شخص يبتسم ويحمل علبة كريم Tasanya" data-en-alt="A smiling person holding a Tasanya cream jar" width="390" height="520"></div>
+<div class="pill p1"><span class="badge-v"><svg class="ico"><use href="#i-verified"/></svg>Verified Trials</span></div>
+<div class="pill p2"><span class="dot" style="background:var(--sage-soft)"><svg class="ico"><use href="#i-community"/></svg></span><span data-en="A community that shares, honestly">مجتمع يشارك بصدق</span></div>
+</div>
+</div>
+</section>
+
+<section class="statement">
+<div class="wrap">
+<img class="orn rv" src="assets/mark.svg" alt="" width="64" height="58" loading="lazy" decoding="async">
+<p class="rv" data-en="Products that are &lt;b&gt;tried&lt;/b&gt; before they reach you. A community that shares &lt;b&gt;honestly&lt;/b&gt;. And an advisor by your side in every &lt;b&gt;routine&lt;/b&gt;.">منتجات <b>تُجرَّب</b> قبل أن تصلك، ومجتمع يشارك <b>بصدق</b>، ومستشار يرافقك في كل <b>روتين</b>.</p>
+<div class="sig rv">TASANYA</div>
+</div>
+</section>
+
+<section class="coming" id="coming">
+<div class="wrap">
+<div class="rv">
+<div class="kicker">Coming soon</div>
+<h2 data-en="What's being prepared">ما الذي يُحضَّر</h2>
+<p class="sub" data-en="Four things we're preparing slowly and with care, so they reach you as they should.">أربعة أشياء نحضّرها على مهل وبعناية، حتى تصلك كما يجب.</p>
+<div class="list">
+<div class="item"><span class="ic" style="background:var(--t-skin)"><svg class="ico"><use href="#i-bag"/></svg></span><div><h3 data-en="A verified store">متجر موثّق</h3><p data-en="Skin, makeup, hair and body care, each product with its own trial record.">عناية بالبشرة والمكياج والشعر والجسم، ولكل منتج سجل تجربته.</p></div><span class="when" data-en="Soon">قريبًا</span></div>
+<div class="item"><span class="ic" style="background:var(--sage-soft)"><svg class="ico"><use href="#i-verified"/></svg></span><div><h3>Verified Trials</h3><p data-en="Real people try the product and share their results as they are.">أشخاص حقيقيون يجرّبون المنتج ويشاركون نتائجهم كما هي.</p></div><span class="when" data-en="Soon">قريبًا</span></div>
+<div class="item"><span class="ic" style="background:var(--t-body)"><svg class="ico"><use href="#i-community"/></svg></span><div><h3 data-en="The community">المجتمع</h3><p data-en="A warm space for routines, questions and honest experiences.">مساحة دافئة للروتين والأسئلة والتجارب الصادقة.</p></div><span class="when" data-en="Soon">قريبًا</span></div>
+<div class="item"><span class="ic" style="background:var(--rose-soft)"><svg class="ico"><use href="#i-advisor"/></svg></span><div><h3 data-en="The AI advisor">المستشار الذكي</h3><p data-en="General guidance to help build a routine that suits you.">إرشاد عام يساعد في بناء روتين يناسبك.</p></div><span class="when" data-en="Soon">قريبًا</span></div>
+</div>
+</div>
+<div class="phone-stage rv" id="app" aria-hidden="true">
+<div class="phone"><div class="screen">
+<span class="notch"></span>
+<div class="s-top"><div><span style="font-size:12px;color:var(--ink-muted)" data-en="Hello">أهلًا بك</span><b class="wordmark" style="display:block;font-size:15px;letter-spacing:.24em;margin-top:2px">TASANYA</b></div><img src="assets/logo.svg" alt="" width="34" height="34" loading="lazy"></div>
+<div class="s-hero"><div class="img" style="background-image:url(assets/hero-photo.jpg)"></div><div class="txt"><b data-en="Products tested with care before they reach you">منتجات مُختبرة بعناية قبل أن تصلك</b><span class="s-btn" data-en="Soon">قريبًا</span></div></div>
+<div class="s-cats">
+<div class="s-cat"><i style="background:var(--t-skin)"><svg class="ico"><use href="#i-skin"/></svg></i><span data-en="Skin">بشرة</span></div>
+<div class="s-cat"><i style="background:var(--t-makeup)"><svg class="ico"><use href="#i-makeup"/></svg></i><span data-en="Makeup">مكياج</span></div>
+<div class="s-cat"><i style="background:var(--t-hair)"><svg class="ico"><use href="#i-hair"/></svg></i><span data-en="Hair">شعر</span></div>
+<div class="s-cat"><i style="background:var(--t-body)"><svg class="ico"><use href="#i-body"/></svg></i><span data-en="Body">جسم</span></div>
+</div>
+<div class="s-title"><b data-en="Verified products">منتجات موثّقة</b></div>
+<div class="s-row">
+<div class="s-card"><div class="ph" style="background:var(--t-skin)"><svg class="ico"><use href="#i-skin"/></svg><span class="seal"><svg class="ico"><use href="#i-check"/></svg></span></div><div class="meta"><b data-en="Face serum">سيروم للوجه</b><span data-en="Soon">قريبًا</span></div></div>
+<div class="s-card"><div class="ph" style="background:var(--t-hair)"><svg class="ico"><use href="#i-hair"/></svg><span class="seal"><svg class="ico"><use href="#i-check"/></svg></span></div><div class="meta"><b data-en="Hair mask">قناع للشعر</b><span data-en="Soon">قريبًا</span></div></div>
+<div class="s-card"><div class="ph" style="background:var(--t-body)"><svg class="ico"><use href="#i-body"/></svg><span class="seal"><svg class="ico"><use href="#i-check"/></svg></span></div><div class="meta"><b data-en="Body lotion">لوشن للجسم</b><span data-en="Soon">قريبًا</span></div></div>
+</div>
+<div class="s-tabs">
+<div class="on"><svg class="ico"><use href="#i-bag-filled"/></svg><span data-en="Store">المتجر</span></div>
+<div><svg class="ico"><use href="#i-community"/></svg><span data-en="Community">المجتمع</span></div>
+<div><svg class="ico"><use href="#i-advisor"/></svg><span data-en="Advisor">المستشار</span></div>
+<div><svg class="ico"><use href="#i-profile"/></svg><span data-en="Account">حسابي</span></div>
+</div>
+</div></div>
+</div>
+</div>
+</section>
+
+<section class="cats" id="categories">
+<div class="wrap">
+<div class="kicker rv">Categories</div>
+<h2 class="rv" data-en="Care for every detail">عناية بكل تفاصيلك</h2>
+<p class="sub rv" data-en="Five sections that cover your whole routine, launching soon.">خمسة أقسام تغطي روتينك كاملًا، قريبًا.</p>
+<div class="cat-row rv">
+<div class="cat"><i style="background:var(--t-skin)"><svg class="ico"><use href="#i-skin"/></svg></i><span data-en="Skin">بشرة</span></div>
+<div class="cat"><i style="background:var(--t-makeup)"><svg class="ico"><use href="#i-makeup"/></svg></i><span data-en="Makeup">مكياج</span></div>
+<div class="cat"><i style="background:var(--t-hair)"><svg class="ico"><use href="#i-hair"/></svg></i><span data-en="Hair">شعر</span></div>
+<div class="cat"><i style="background:var(--t-body)"><svg class="ico"><use href="#i-body"/></svg></i><span data-en="Body">جسم</span></div>
+<div class="cat"><i style="background:var(--rose-soft)"><svg class="ico"><use href="#i-care"/></svg></i><span data-en="Aftercare">ما بعد الإجراء</span></div>
+</div>
+</div>
+</section>
+
+<section class="finale">
+<div class="wrap">
+<div class="finale-card rv">
+<img class="logo" src="assets/logo.svg" alt="Tasanya" width="200" height="200" loading="lazy" decoding="async">
+<h2 data-en="See you soon">نلتقي قريبًا</h2>
+<p class="sub" data-en="&lt;bdi class=&quot;latin&quot;&gt;Tasanya&lt;/bdi&gt; is coming soon to the App Store and Google Play.">تطبيق <bdi class="latin">Tasanya</bdi> قريبًا على <bdi class="latin">App Store</bdi> و<bdi class="latin">Google Play</bdi>.</p>
+<div class="stores">
+<span class="store"><span class="tag" data-en="Soon">قريبًا</span><svg class="ico"><use href="#i-apple"/></svg><span><small>Coming soon on the</small><b>App Store</b></span></span>
+<span class="store"><span class="tag" data-en="Soon">قريبًا</span><svg class="ico"><use href="#i-play"/></svg><span><small>COMING SOON ON</small><b>Google Play</b></span></span>
+</div>
+<p class="fine" data-en="Made with care in Amman.">صُنع بعناية في عمّان.</p>
+</div>
+</div>
+</section>
+</main>
+
+<footer>
+<div class="wrap">
+<span class="f-brand"><img src="assets/logo.svg" alt="" width="30" height="30" loading="lazy"><span>© 2026 <bdi class="latin">Tasanya</bdi></span></span>
+<a href="mailto:info@tasanya.com" dir="ltr">info@tasanya.com</a>
+<span data-en="Beauty with confidence, verified by us">جمالك بثقة، والتوثيق علينا</span>
+</div>
+</footer>
+
+<button class="fab" id="fab" type="button" aria-label="المستشار الذكي" aria-controls="panel" aria-expanded="false"><span class="orb"><svg class="ico"><use href="#i-advisor"/></svg></span><span class="lbl" data-en="AI advisor">المستشار الذكي</span></button>
+<div class="panel" id="panel" role="dialog" aria-label="المستشار الذكي">
+<div class="panel-h"><span class="orb" style="width:36px;height:36px"><svg class="ico" style="width:20px;height:20px"><use href="#i-advisor"/></svg></span><div><b data-en="AI advisor">المستشار الذكي</b><small data-en="Coming soon in the app">قريبًا في التطبيق</small></div><button class="x" id="panelX" type="button" aria-label="إغلاق">×</button></div>
+<div class="panel-b">
+<div class="bubble" data-en="Hello. Soon I'll be here to help you build a care routine and understand ingredients.">أهلًا بك. قريبًا سأكون هنا للمساعدة في بناء روتين عناية وفهم المكونات.</div>
+<p class="fine2" data-en="General guidance only, not a replacement for a medical consultation.">إرشاد عام فقط، ولا يغني عن الاستشارة الطبية.</p>
+</div>
+</div>
+
+<script>
+(function(){
+var html=document.documentElement;
+var nodes=[].slice.call(document.querySelectorAll('[data-en]'));
+nodes.forEach(function(n){n.setAttribute('data-ar',n.innerHTML)});
+var imgs=[].slice.call(document.querySelectorAll('[data-en-alt]'));
+imgs.forEach(function(n){n.setAttribute('data-ar-alt',n.alt)});
+var btn=document.getElementById('langBtn');
+function setLang(l){
+html.lang=l; html.dir=l==='en'?'ltr':'rtl';
+nodes.forEach(function(n){n.innerHTML=n.getAttribute(l==='en'?'data-en':'data-ar')});
+imgs.forEach(function(n){n.alt=n.getAttribute(l==='en'?'data-en-alt':'data-ar-alt')});
+btn.textContent=l==='en'?'عربي':'EN';
+document.title=l==='en'?'Tasanya — Coming soon | Beauty with confidence, verified by us':'Tasanya — قريبًا | جمالك بثقة، والتوثيق علينا';
+try{localStorage.setItem('tasanya-lang',l)}catch(e){}
+}
+btn.addEventListener('click',function(){setLang(html.lang==='en'?'ar':'en')});
+var saved=null;try{saved=localStorage.getItem('tasanya-lang')}catch(e){}
+var q=new URLSearchParams(location.search).get('lang');
+if(q==='en'||(!q&&saved==='en'))setLang('en');
+
+var fab=document.getElementById('fab'),panel=document.getElementById('panel');
+function toggle(o){panel.classList.toggle('open',o);fab.setAttribute('aria-expanded',o)}
+fab.addEventListener('click',function(){toggle(!panel.classList.contains('open'))});
+document.getElementById('panelX').addEventListener('click',function(){toggle(false)});
+document.addEventListener('keydown',function(e){if(e.key==='Escape')toggle(false)});
+
+var rv=[].slice.call(document.querySelectorAll('.rv'));
+if('IntersectionObserver' in window && !/[?&]static/.test(location.search)){
+var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}})},{threshold:.15});
+rv.forEach(function(el){io.observe(el)});
+} else rv.forEach(function(el){el.classList.add('in')});
+})();
+</script>
+</body>
+</html>

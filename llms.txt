@@ -1,0 +1,22 @@
+# Tasanya
+
+> Tasanya (tasanya.com) is an upcoming beauty and care community from Amman, Jordan. Its slogan in Arabic is "جمالك بثقة، والتوثيق علينا" ("Beauty with confidence, verified by us"). The app is coming soon to the App Store and Google Play. This site is an early preview; the full launch is coming soon.
+
+## What Tasanya is preparing
+- A verified store: skin care, makeup, hair care, body care and gentle aftercare products. Each product will carry its own trial record.
+- Verified Trials: real people try a product before it is listed and their results are shared as they are.
+- The community: a space to share routines, questions and honest experiences.
+- The AI advisor: general guidance to help build a care routine. It does not replace a medical consultation.
+
+## Facts
+- Name: Tasanya (always written in Latin letters)
+- Based in: Amman, Jordan
+- Languages: Arabic (primary) and English
+- Status: coming soon; no products are sold yet
+- Website: https://tasanya.com/
+- Contact: info@tasanya.com
+
+## Links
+- [Home (Arabic)](https://tasanya.com/): the Tasanya coming-soon page
+- [Home (English)](https://tasanya.com/?lang=en): the same page in English
+- [Markdown version](https://tasanya.com/index.md): this page as plain Markdown
