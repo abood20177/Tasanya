@@ -48,3 +48,4 @@ AddDefaultCharset utf-8
   Require all denied
 </FilesMatch>
 RedirectMatch 404 /\.git
+RedirectMatch 404 ^/tools/

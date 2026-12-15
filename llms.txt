@@ -17,6 +17,7 @@
 - Contact: info@tasanya.com
 
 ## Links
+- [Community](https://tasanya.com/community/): member experiences and questions (sign-in required)
 - [Shop](https://tasanya.com/shop/): published products with their Verified Trials records
 - [Home (Arabic)](https://tasanya.com/): the Tasanya coming-soon page
 - [Home (English)](https://tasanya.com/?lang=en): the same page in English

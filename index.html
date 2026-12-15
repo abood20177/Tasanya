@@ -259,6 +259,10 @@ html[dir] .fab{padding:8px;right:16px;bottom:16px}
 footer .wrap{justify-content:center;text-align:center}
 }
 @media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important;scroll-behavior:auto!important}.rv{opacity:1;transform:none}}
+.cta{display:flex;flex-wrap:wrap;gap:12px;margin:0 0 18px}
+.cbtn{display:inline-flex;align-items:center;justify-content:center;min-height:54px;padding:0 28px;border-radius:999px;background:var(--rose-deep);color:#fff;font-weight:500;font-size:16px;box-shadow:0 10px 26px rgba(142,84,80,.25);transition:transform .2s}
+.cbtn:hover{transform:translateY(-2px)}
+.cbtn.ghost{background:rgba(255,251,247,.8);color:var(--ink);border:1px solid var(--line);box-shadow:none}
 </style>
 <script type="application/ld+json">
 {"@context":"https://schema.org","@graph":[
@@ -291,6 +295,8 @@ footer .wrap{justify-content:center;text-align:center}
 <a href="#categories" data-en="Categories">الأقسام</a>
 <a href="#app" data-en="The app">التطبيق</a>
 <a href="/shop/" data-en="Shop">المتجر</a>
+<a href="/community/" data-en="Community">المجتمع</a>
+<a href="/account/" data-en="Account">حسابي</a>
 <button class="lang" id="langBtn" type="button" lang="en">EN</button>
 </nav>
 </div>
@@ -304,6 +310,7 @@ footer .wrap{justify-content:center;text-align:center}
 <div class="soon"><span data-en="Coming soon">قريبًا</span></div>
 <h1 data-en="Beauty with confidence, &lt;em&gt;verified by us&lt;/em&gt;">جمالك بثقة، <em>والتوثيق علينا</em></h1>
 <p class="lead" data-en="Something beautiful is being prepared with care in Amman. A community for beauty and care, and a store whose products are tried by real people before they reach you.">شيء جميل يُحضَّر بعناية في عمّان. مجتمع مختص بالتجميل والعناية، ومتجر تُجرَّب منتجاته على أشخاص حقيقيين قبل أن تصلك.</p>
+<div class="cta"><a class="cbtn" href="/shop/" data-en="Visit the shop">تصفّح المتجر</a><a class="cbtn ghost" href="/community/" data-en="Join the community">انضم إلى المجتمع</a></div>
 <div class="stores" aria-label="App stores">
 <span class="store"><span class="tag" data-en="Soon">قريبًا</span><svg class="ico"><use href="#i-apple"/></svg><span><small>Coming soon on the</small><b>App Store</b></span></span>
 <span class="store"><span class="tag" data-en="Soon">قريبًا</span><svg class="ico"><use href="#i-play"/></svg><span><small>COMING SOON ON</small><b>Google Play</b></span></span>
@@ -349,7 +356,7 @@ footer .wrap{justify-content:center;text-align:center}
 <div class="s-cat"><i style="background:var(--t-skin)"><svg class="ico"><use href="#i-skin"/></svg></i><span data-en="Skin">بشرة</span></div>
 <div class="s-cat"><i style="background:var(--t-makeup)"><svg class="ico"><use href="#i-makeup"/></svg></i><span data-en="Makeup">مكياج</span></div>
 <div class="s-cat"><i style="background:var(--t-hair)"><svg class="ico"><use href="#i-hair"/></svg></i><span data-en="Hair">شعر</span></div>
-<div class="s-cat"><i style="background:var(--t-body)"><svg class="ico"><use href="#i-body"/></svg></i><span data-en="Body">جسم</span></div>
+<div class="s-cat"><i style="background:var(--t-body)"><svg class="ico"><use href="#i-body"/></svg></i><span data-en="Body">جسم</span></a>
 </div>
 <div class="s-title"><b data-en="Verified products">منتجات موثّقة</b></div>
 <div class="s-row">
@@ -374,10 +381,10 @@ footer .wrap{justify-content:center;text-align:center}
 <h2 class="rv" data-en="Care for every detail">عناية بكل تفاصيلك</h2>
 <p class="sub rv" data-en="Four sections that cover your whole routine, launching soon.">أربعة أقسام تغطي روتينك كاملًا، قريبًا.</p>
 <div class="cat-row rv">
-<div class="cat"><i style="background:var(--t-skin)"><svg class="ico"><use href="#i-skin"/></svg></i><span data-en="Skin">بشرة</span></div>
-<div class="cat"><i style="background:var(--t-makeup)"><svg class="ico"><use href="#i-makeup"/></svg></i><span data-en="Makeup">مكياج</span></div>
-<div class="cat"><i style="background:var(--t-hair)"><svg class="ico"><use href="#i-hair"/></svg></i><span data-en="Hair">شعر</span></div>
-<div class="cat"><i style="background:var(--t-body)"><svg class="ico"><use href="#i-body"/></svg></i><span data-en="Body">جسم</span></div>
+<a class="cat" href="/shop/?category=skincare"><i style="background:var(--t-skin)"><svg class="ico"><use href="#i-skin"/></svg></i><span data-en="Skin">بشرة</span></a>
+<a class="cat" href="/shop/?category=makeup"><i style="background:var(--t-makeup)"><svg class="ico"><use href="#i-makeup"/></svg></i><span data-en="Makeup">مكياج</span></a>
+<a class="cat" href="/shop/?category=hair"><i style="background:var(--t-hair)"><svg class="ico"><use href="#i-hair"/></svg></i><span data-en="Hair">شعر</span></a>
+<a class="cat" href="/shop/?category=body"><i style="background:var(--t-body)"><svg class="ico"><use href="#i-body"/></svg></i><span data-en="Body">جسم</span></a>
 
 </div>
 </div>
@@ -450,5 +457,7 @@ rv.forEach(function(el){io.observe(el)});
 } else rv.forEach(function(el){el.classList.add('in')});
 })();
 </script>
+<script src="/assets/config.js"></script>
+<script src="/assets/advisor.js" defer></script>
 </body>
 </html>

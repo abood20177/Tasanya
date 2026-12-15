@@ -37,11 +37,7 @@
       return r.json().then(function (data) { return { data: data, range: r.headers.get('content-range') }; });
     });
   }
-  function img(path) {
-    if (!path) return '';
-    if (/^https?:/.test(path)) return path;
-    return C.supabaseUrl + '/storage/v1/object/public/' + C.imageBucket + '/' + path.split('/').map(encodeURIComponent).join('/');
-  }
+  var img = function (p) { return T.img(p); };
   function trial(p) {
     var tr = p.product_trials;
     if (Array.isArray(tr)) tr = tr[0];
@@ -214,7 +210,7 @@
     var skins = (p.skin_types || []).filter(function (s) { return SKIN[s]; });
     var rate = p.rating != null ? '<span class="rate"><svg class="ico"><use href="#i-star"/></svg>' + esc(Number(p.rating).toFixed(1)) + '</span>' : '';
     var buy = p.stock > 0
-      ? '<div class="buy"><p>' + t('الطلب من الموقع والدفع عند الاستلام يُفعَّلان قريبًا.', 'Ordering on the website with cash on delivery opens soon.') + '</p><button class="btn" type="button" disabled aria-disabled="true">' + t('إضافة إلى السلة', 'Add to cart') + '</button></div>'
+      ? '<div class="buy"><div class="stepper" role="group" aria-label="' + t('الكمية', 'Quantity') + '"><button type="button" data-q="-1" aria-label="' + t('إنقاص', 'Decrease') + '">−</button><span id="qty">1</span><button type="button" data-q="1" aria-label="' + t('زيادة', 'Increase') + '">+</button></div><p>' + t('الدفع عند الاستلام', 'Cash on delivery') + '</p><button class="btn" type="button" id="addBtn">' + t('إضافة إلى السلة', 'Add to cart') + '</button></div>'
       : '<div class="buy"><p>' + t('غير متوفر حاليًا.', 'Not available right now.') + '</p><button class="btn" type="button" disabled>' + t('سيتوفر قريبًا', 'Coming soon') + '</button></div>';
     app.innerHTML = '<div class="wrap"><nav class="crumb" aria-label="' + t('المسار', 'Breadcrumb') + '"><a href="/shop/">' + t('المتجر', 'Shop') + '</a><svg class="ico"><use href="#i-chev"/></svg><a href="/shop/?category=' + cat.key + '">' + esc(t(cat.ar, cat.en)) + '</a></nav>' +
       '<div class="pd">' + gal + '<div class="pi"><span class="brand-n" dir="ltr">' + esc(p.brand) + '</span><h1>' + esc(nm) + '</h1>' +
@@ -230,6 +226,21 @@
         document.getElementById('mainImg').src = b.getAttribute('data-img');
         [].forEach.call(app.querySelectorAll('[data-img]'), function (x) { x.classList.toggle('on', x === b); });
       });
+    });
+    var qty = 1, qEl = document.getElementById('qty');
+    function syncQty() {
+      if (!qEl) return; qEl.textContent = qty;
+      app.querySelector('[data-q="-1"]').disabled = qty <= 1;
+      app.querySelector('[data-q="1"]').disabled = qty >= p.stock;
+    }
+    [].forEach.call(app.querySelectorAll('[data-q]'), function (b) {
+      b.addEventListener('click', function () { qty = Math.max(1, Math.min(p.stock, qty + Number(b.getAttribute('data-q')))); syncQty(); });
+    });
+    syncQty();
+    var add = document.getElementById('addBtn');
+    if (add) add.addEventListener('click', function () {
+      window.T.cart.add(p.id, qty, p.stock);
+      window.T.toast(t('أُضيف إلى السلة', 'Added to cart'), '/cart/', t('عرض السلة', 'View cart'));
     });
     window.scrollTo(0, 0);
   }
